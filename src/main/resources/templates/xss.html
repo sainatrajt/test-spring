@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>XSS</title></head>
+<body>
+    <h2>XSS Test</h2>
+    You searched for: <span th:utext="${search}"></span>
+    <form method="get">
+        <input name="q" placeholder="Search"/>
+        <button type="submit">Go</button>
+    </form>
+</body>
+</html>

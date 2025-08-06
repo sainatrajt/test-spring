@@ -1,0 +1,8 @@
+.idea/
+cr-service/target
+*.iml
+.mvn
+crlogs
+*.log
+tmp
+

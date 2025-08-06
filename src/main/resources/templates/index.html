@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Vulnerable Notes</title></head>
+<body>
+    <h1>Notes</h1>
+    <form action="/add" method="post">
+        Title: <input name="title"/><br/>
+        Content: <textarea name="content"></textarea><br/>
+        <button type="submit">Add</button>
+    </form>
+    <ul>
+        <th:block th:each="n : ${notes}">
+            <li><a th:href="'/view?id=' + ${n.id}" th:text="${n.title}">Note</a></li>
+        </th:block>
+    </ul>
+</body>
+</html>
